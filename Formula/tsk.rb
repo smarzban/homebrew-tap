@@ -6,23 +6,23 @@ class Tsk < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/smarzban/tsk/releases/download/v0.14.1/tsk-v0.14.1-aarch64-apple-darwin.tar.gz"
-      sha256 "d4181cd56888e3547ff46b8201d019c00c5354ebdb968f006cc44444797735b8"
+      url "https://github.com/smarzban/tsk/releases/download/v0.15.0/tsk-v0.15.0-aarch64-apple-darwin.tar.gz"
+      sha256 "88301b914205a6d6dac84ee38597fc6d518703880c77d167536878a3cd1a4fcc"
     end
     on_intel do
-      url "https://github.com/smarzban/tsk/releases/download/v0.14.1/tsk-v0.14.1-x86_64-apple-darwin.tar.gz"
-      sha256 "e72ba1c48647de61aa944852aa3423401ab6a4d0774e5c16b6a94a98ef82b532"
+      url "https://github.com/smarzban/tsk/releases/download/v0.15.0/tsk-v0.15.0-x86_64-apple-darwin.tar.gz"
+      sha256 "e01429dd78cbad1376071e16d0c67812cd498f827dca71b95f1099ada2583746"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/smarzban/tsk/releases/download/v0.14.1/tsk-v0.14.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "778198d50cfbe49898ccb7230568304939a2536d1fd3f04be303c191e0e48ab5"
+      url "https://github.com/smarzban/tsk/releases/download/v0.15.0/tsk-v0.15.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "565a9e36ca33a6bc65fcc3337ea41d0fd8f6f84f24160e0b0283d6e41b57cf6c"
     end
     on_intel do
-      url "https://github.com/smarzban/tsk/releases/download/v0.14.1/tsk-v0.14.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "05a6c4ac8ea3f7ca37ab0b103d6b29e790d562d8dc6560825a58ff41533eb26b"
+      url "https://github.com/smarzban/tsk/releases/download/v0.15.0/tsk-v0.15.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "730aea861345b6c499759b4049e7edf7e4bfc022298d8794b7e6b9a02f31583e"
     end
   end
 
